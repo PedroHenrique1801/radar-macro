@@ -17,7 +17,6 @@ def buscar_informacao_openai():
     pergunta = "Qual a visão do comitê sobre as contas públicas e o cenário fiscal?"
     
     data_corte = "2024-01-01" 
-    
     print(f"Pergunta: '{pergunta}'")
     print(f"Filtro Ativo: Documentos publicados a partir de {data_corte}\n")
 
