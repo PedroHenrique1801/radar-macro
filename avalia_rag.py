@@ -6,7 +6,7 @@ DB_PORT = "5432"
 DB_USER = "radar"
 DB_PASS = "radar123"
 DB_NAME = "radar_macro"
-DATA_CORTE = "2024-01-01"
+DATA_CORTE = "2024-01-01" 
 
 def rodar_avaliacao():
     perguntas = [
